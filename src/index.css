@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-main font-sans text-ink; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-violet-400; }
+}
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 md:px-10; }
+  .btn { @apply inline-flex min-h-11 items-center justify-center rounded-lg border px-5 font-semibold transition motion-reduce:transition-none; }
+  .btn-primary { @apply btn border-accent bg-accent text-white hover:bg-violet-700; }
+  .btn-secondary { @apply btn border-line bg-card hover:border-violet-400; }
+}
